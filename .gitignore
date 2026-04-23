@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data directories (generated at runtime)
+chroma_data/
+uploads/
+logs/
+output/
+tmp/
+
+# Reports, posters, presentations (not source code)
+*.docx
+*.pages
+*.pptx
+*.pdf
+*.rtf
+*.numbers
+*.txt
+!requirements.txt
+!test_data/**/*.txt
+
+# PRD / planning docs
+PRD.md
+PRD_Version2.md
+
+# Project reports
+project report/
+
+# UI screenshots (old, pre-rename)
+ui_*.png
+
+# Fill script (one-off data generation)
+fill_query_log.py
+
+# Poster abstract
+Poster_Abstract_Peddineni.txt
+
+# Test / cache
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Docker
+*.log

@@ -1,0 +1,249 @@
+GREENFIELD COMMUNITY HOSPITAL — 2025 ANNUAL REPORT
+
+EXECUTIVE SUMMARY
+
+Greenfield Community Hospital (GCH) completed its 43rd year of operation in 2025, serving the greater
+Greenfield metropolitan area and surrounding rural counties. The hospital is a 312-bed acute care
+facility licensed by the state of Pennsylvania and accredited by The Joint Commission. GCH operates
+as a nonprofit 501(c)(3) organization governed by a 15-member board of trustees.
+
+Total patient volume in 2025 reached 18,742 inpatient admissions and 87,430 outpatient visits,
+representing a 6.3% increase in inpatient volume and a 12.1% increase in outpatient services compared
+to 2024. Emergency Department visits totaled 52,118, an average of 143 per day. Of those, 14,893
+(28.6%) resulted in inpatient admission.
+
+Net patient revenue for 2025 was $284.6 million, an increase of $31.2 million (12.3%) over the prior
+year. Operating expenses totaled $271.8 million, yielding an operating margin of 4.5%. The hospital
+ended the year with 127 days of cash on hand and a debt service coverage ratio of 2.8x.
+
+GCH employed 2,147 full-time equivalent (FTE) staff as of December 31, 2025. The medical staff
+includes 312 physicians across 28 specialty departments. Nursing staff turnover declined from 18.4%
+in 2024 to 14.2% in 2025, attributed to the implementation of the Nurse Retention and Advancement
+Program (NRAP) launched in March 2025.
+
+
+DEPARTMENT PERFORMANCE
+
+Emergency Department
+Medical Director: Dr. Rachel Okonkwo (appointed July 2023)
+The ED operated 24/7 with an average of 18 physicians and 42 nurses per shift. Median door-to-
+provider time improved from 28 minutes in 2024 to 19 minutes in 2025. The Left Without Being Seen
+(LWBS) rate dropped from 4.8% to 2.9%. The department achieved a patient satisfaction score of 87.2
+out of 100, up from 81.5 in the prior year.
+
+In October 2025, the ED completed a $3.2 million expansion adding 8 treatment bays, bringing the
+total from 34 to 42. The expansion included a dedicated behavioral health assessment area with 4
+secure rooms, addressing a long-standing capacity gap.
+
+Critical care transports coordinated through GCH's partnership with LifeFlight averaged 23 per month
+in 2025. Transfer agreements are maintained with the University of Pennsylvania Health System,
+Jefferson Health, and Lehigh Valley Health Network for Level I trauma and specialized services not
+available at GCH.
+
+Surgical Services
+Chief of Surgery: Dr. Martin Cheng
+Total surgical cases in 2025: 8,934 (4,127 inpatient, 4,807 outpatient). This represents a 9.8%
+increase over 2024. Operating room utilization averaged 78.3% across 12 suites during prime time
+hours (7:00 AM to 3:00 PM).
+
+Notable additions in 2025 include the Mako robotic-assisted surgery system for total knee and hip
+replacements, acquired in April 2025 at a cost of $1.4 million. Dr. Sarah Kleinman performed the
+first robotic knee replacement at GCH on May 12, 2025. By year-end, 142 robotic-assisted joint
+procedures had been completed with an average length of stay of 1.2 days, compared to 2.8 days
+for traditional joint replacement surgery.
+
+The bariatric surgery program, led by Dr. James Patel, performed 234 procedures in 2025, up from
+189 in 2024. The program received re-accreditation from the Metabolic and Bariatric Surgery
+Accreditation and Quality Improvement Program (MBSAQIP) in September 2025.
+
+Cardiology
+Chair: Dr. Anita Vasquez
+The cardiac catheterization lab performed 1,847 procedures in 2025, including 612 percutaneous
+coronary interventions (PCI). Door-to-balloon time for STEMI patients averaged 54 minutes, within
+the national benchmark of 90 minutes. The department implanted 89 permanent pacemakers and 47
+implantable cardioverter-defibrillators (ICDs).
+
+The heart failure clinic, launched in February 2025 under the direction of Dr. William Tsao, enrolled
+283 patients in its first year. Thirty-day readmission rates for heart failure patients dropped from
+22.1% in 2024 to 14.7% in 2025. The clinic uses remote patient monitoring devices that transmit
+daily weight and blood pressure readings to a team of 3 nurse practitioners.
+
+The hospital invested $2.1 million in a new cardiac MRI suite, operational since August 2025. The
+Siemens MAGNETOM Vida 3T scanner provides advanced cardiac imaging previously unavailable in the
+Greenfield area, reducing the need for patients to travel to Philadelphia for specialized diagnostics.
+
+Obstetrics and Women's Health
+Chair: Dr. Michelle Frazier
+Total deliveries in 2025: 1,823 (1,412 vaginal, 411 cesarean). The cesarean rate of 22.5% is below
+the national average of 32.1%. The department's VBAC (vaginal birth after cesarean) success rate was
+74.3%.
+
+The Neonatal Intensive Care Unit (NICU), a Level II facility with 14 bassinets, cared for 287 infants
+in 2025. Average NICU length of stay was 11.4 days. The NICU maintained a zero central-line-associated
+bloodstream infection (CLABSI) rate for the third consecutive year.
+
+A new midwifery program launched in June 2025, with 3 certified nurse-midwives joining the medical
+staff. The midwifery team attended 218 deliveries from June through December. Patient satisfaction
+scores for midwifery-attended births averaged 94.8 out of 100.
+
+Oncology
+Director: Dr. Robert Yoon
+The Cancer Center treated 1,247 new cancer patients in 2025. The most common diagnoses were breast
+cancer (289 cases), lung cancer (198 cases), colorectal cancer (167 cases), prostate cancer (154 cases),
+and hematologic malignancies (112 cases).
+
+Radiation therapy delivered 14,820 treatment sessions using a new Varian TrueBeam linear accelerator
+installed in January 2025 at a cost of $4.8 million. The system enables stereotactic body radiation
+therapy (SBRT) and stereotactic radiosurgery (SRS), reducing treatment time from 30 minutes to as
+little as 5 minutes per session.
+
+The multidisciplinary tumor board met weekly, reviewing an average of 22 cases per session. GCH
+participates in 14 active clinical trials through partnerships with the National Cancer Institute
+and Eastern Cooperative Oncology Group (ECOG).
+
+
+QUALITY AND SAFETY
+
+Hospital-acquired infection rates per 1,000 patient days:
+- CLABSI: 0.42 (national benchmark: 0.77)
+- CAUTI: 0.68 (national benchmark: 1.12)
+- MRSA: 0.31 (national benchmark: 0.53)
+- C. difficile: 0.52 (national benchmark: 0.61)
+- Surgical site infections: 0.87 (national benchmark: 1.34)
+
+Falls with injury rate: 1.23 per 1,000 patient days (national benchmark: 1.65)
+Medication error rate: 0.08 per 1,000 doses administered
+
+Patient satisfaction (HCAHPS) overall hospital rating:
+- 2023: 73.4
+- 2024: 77.8
+- 2025: 82.1
+
+The hospital achieved Leapfrog "A" Safety Grade for both spring and fall 2025 assessment periods.
+GCH was named a Top 100 Rural and Community Hospital by the Chartis Center for Rural Health for
+the second consecutive year.
+
+Mortality index (observed-to-expected ratio): 0.82 — indicating lower-than-expected mortality.
+Risk-adjusted 30-day readmission rate: 11.4% (national average: 15.2%).
+
+
+FINANCIAL SUMMARY
+
+Revenue:
+- Net patient revenue: $284.6 million
+- Other operating revenue: $8.4 million
+- Non-operating revenue (investments, donations): $12.3 million
+- Total revenue: $305.3 million
+
+Expenses:
+- Salaries and benefits: $158.2 million (58.2% of operating expenses)
+- Supplies and pharmaceuticals: $52.4 million (19.3%)
+- Purchased services: $24.7 million (9.1%)
+- Depreciation and amortization: $18.9 million (7.0%)
+- Interest expense: $8.1 million (3.0%)
+- Other operating expenses: $9.5 million (3.5%)
+- Total operating expenses: $271.8 million
+
+Operating income: $12.8 million
+Net income (including non-operating): $33.5 million
+Capital expenditures in 2025: $28.4 million
+
+Major capital investments:
+1. Cardiac MRI suite (Siemens MAGNETOM Vida 3T): $2.1 million
+2. Varian TrueBeam linear accelerator: $4.8 million
+3. Mako robotic surgery system: $1.4 million
+4. ED expansion (8 treatment bays): $3.2 million
+5. Electronic health record upgrade (Epic Hyperdrive): $6.2 million
+6. Central plant chiller replacement: $1.8 million
+7. Parking garage structural repairs: $2.4 million
+
+
+COMMUNITY BENEFIT
+
+GCH provided $32.1 million in community benefit in 2025:
+- Charity care (unreimbursed cost of services to qualifying patients): $14.8 million
+- Medicaid shortfall (difference between Medicaid reimbursement and cost): $11.2 million
+- Community health programs: $3.4 million
+- Health professions education: $1.6 million
+- Research: $640,000
+- Community building activities: $460,000
+
+The Community Health Needs Assessment (CHNA) completed in June 2025 identified the following
+priority areas for 2026-2028:
+1. Behavioral health and substance use disorder services
+2. Access to primary care in rural areas served by GCH
+3. Chronic disease management (diabetes, hypertension, COPD)
+4. Maternal health equity
+
+In response, the hospital announced the Rural Health Initiative, committing $5.5 million over three
+years to open two satellite primary care clinics in underserved areas of Carbon and Monroe counties.
+The first clinic is expected to open in Palmerton in September 2026. Dr. Lisa Chang has been appointed
+as the initiative's medical director.
+
+The hospital also expanded its school-based health program from 4 to 7 schools in the Greenfield
+Area School District, providing on-site services to approximately 3,200 students. Services include
+physical exams, immunizations, mental health counseling, and acute illness treatment.
+
+
+WORKFORCE DEVELOPMENT
+
+GCH's Nurse Retention and Advancement Program (NRAP), launched in March 2025, includes:
+- Tuition reimbursement up to $8,000/year for BSN and MSN programs
+- Clinical ladder with 4 advancement tiers and associated pay increases of 5-15%
+- Preceptor incentive pay of $3.50/hour while training new nurses
+- Flexible scheduling options including 3x12-hour weekend-only shifts
+
+As of December 2025, 187 nurses were enrolled in the tuition reimbursement program, and 62 had
+advanced at least one tier on the clinical ladder. The program's estimated cost in 2025 was $1.2
+million.
+
+Graduate Medical Education:
+GCH sponsors residency programs in:
+- Internal Medicine (24 residents, 8 per year)
+- Family Medicine (18 residents, 6 per year)
+- General Surgery (15 residents, 3 per year)
+- Emergency Medicine (12 residents, 4 per year)
+
+Total resident complement: 69. The GME program received full accreditation continuation from the
+ACGME in 2025. Match fill rate for the 2025 cycle: 100% across all programs.
+
+
+TECHNOLOGY AND INNOVATION
+
+The Epic Hyperdrive EHR upgrade went live on September 15, 2025, replacing the legacy Epic Hyperspace
+client. The upgrade included implementation of Epic's ambient listening tool for clinical documentation,
+in-basket management AI, and patient portal enhancements including online scheduling and price
+transparency tools.
+
+Telehealth visits in 2025 totaled 14,320, representing 16.4% of all outpatient encounters. The most
+utilized telehealth services were psychiatry (3,840 visits), endocrinology (2,190 visits), and
+primary care follow-ups (2,870 visits). Patient satisfaction with telehealth visits averaged 88.4
+out of 100.
+
+The hospital's cybersecurity program underwent an independent assessment by CrowdStrike in August 2025.
+The assessment rated GCH's security posture as "mature" with recommendations for additional endpoint
+detection capabilities, which were implemented by November 2025 at a cost of $380,000.
+
+BOARD OF TRUSTEES (as of December 31, 2025)
+
+Chair: Margaret Sullivan, MBA (term expires 2027)
+Vice Chair: Dr. Thomas Nakamura (term expires 2026)
+Secretary: Patricia Brennan, JD (term expires 2028)
+Treasurer: David Kim, CPA (term expires 2026)
+
+Members:
+- Bishop Raymond Adeyemi (2027)
+- Consuelo Arias, EdD (2028)
+- Harold Burgess III (2026)
+- Dr. Elizabeth Chen (ex officio, Chief of Medical Staff)
+- Franklin Delacroix, MBA (2027)
+- Grace Johansen, RN, MSN (2028)
+- Michael Kowalski (2026)
+- Dr. Priya Mehta (2027)
+- Samuel Odom (2028)
+- Janet Romano (2026)
+- Thomas Wilson, MBA, FACHE (ex officio, President/CEO)
+
+The Board met 11 times in 2025. Key actions included approval of the FY2026 operating budget of $289
+million, authorization of the Rural Health Initiative, and adoption of a revised Conflict of Interest
+policy effective January 1, 2026.

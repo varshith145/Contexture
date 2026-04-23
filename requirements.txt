@@ -1,0 +1,29 @@
+# Backend
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.6
+
+# Frontend
+streamlit>=1.30.0
+streamlit-option-menu>=0.3.6
+
+# Vector store
+chromadb>=0.4.0
+
+# Graph database
+neo4j>=5.11.0
+
+# NLP
+spacy>=3.7.0
+
+# PDF parsing
+PyMuPDF>=1.23.0
+
+# DOCX parsing
+python-docx>=0.8.11
+
+# Numerical
+numpy>=1.24.0
+
+# HTTP
+requests>=2.31.0

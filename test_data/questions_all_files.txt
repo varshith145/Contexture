@@ -1,0 +1,77 @@
+========================================================================
+QUESTIONS FOR: greenfield_hospital_annual_report.txt
+========================================================================
+
+--- Disambiguation / Temporal Questions  ---
+
+1. What was the CLABSI rate at Greenfield Community Hospital and how does it compare to the national benchmark?
+2. How many total surgical cases were performed in 2025, and what was the split between inpatient and outpatient?
+3. Who is the Medical Director of the Emergency Department and when were they appointed?
+4. What was the 30-day readmission rate for heart failure patients in 2025 compared to 2024?
+5. How much did the Mako robotic surgery system cost and who performed the first procedure with it?
+6. What is the cesarean rate at GCH and how does it compare to the national average?
+7. How many residency programs does GCH sponsor and what is the total resident complement?
+8. What was the hospital's operating margin in 2025?
+9. How much community benefit did GCH provide in 2025 and what was the largest category?
+10. When did the Epic Hyperdrive EHR upgrade go live and what AI features were included?
+
+--- Entity-Relationship Questions (multiple entities in same query) ---
+
+11. What is the relationship between Dr. William Tsao and the heart failure clinic?
+12. How does the NICU's CLABSI record compare to the overall hospital CLABSI rate?
+13. What are the three priority areas identified in the 2025 Community Health Needs Assessment?
+14. How many telehealth visits were there in 2025 and which specialty had the most?
+15. Who is the board chair and when does their term expire?
+
+
+========================================================================
+QUESTIONS FOR: riverside_parks_annual_report.pdf
+========================================================================
+
+--- Disambiguation / Numerical Questions (GraphRAG excels) ---
+
+1. How many total parks does the Riverside County Parks department manage and how are they classified?
+2. Who is the department director and when were they appointed?
+3. What was the total camping revenue in FY2025 and what was the average revenue per campsite per night?
+4. How many youth participated in the athletics programs and how much did the scholarship fund cover?
+5. How much did the Val Verde Community Center renovation cost and when was it completed?
+6. What is the department's total budget and what percentage comes from the County General Fund?
+7. How much water did the smart irrigation controllers save annually?
+8. How many incident reports were filed in FY2025 and what was the most common category?
+9. What is the Learn-to-Swim program and how many children did it serve?
+10. How much did the solar panel installations cost and how much electricity do they generate?
+
+--- Cross-Entity / Relational Questions ---
+
+11. What percentage of the department's expenditures went toward maintenance?
+12. Which trail had the highest usage in FY2025 and how long is it?
+13. What was the cost and scope of the Lake Skinner Campground Expansion?
+What was the total cost of the Val Verde Community Center Renovation and who was the contractor?
+14. How many search and rescue operations were conducted and what was the outcome?
+15. What projects are planned for FY2026 and what are their estimated costs?
+
+
+========================================================================
+QUESTIONS FOR: pinecrest_hoa_minutes.docx
+========================================================================
+
+--- Disambiguation Questions (same entities appear across meetings) ---
+
+1. How much was the HOA assessment increase and when did it take effect?
+2. What happened with the pool renovation - what was the original cost estimate vs the final Phase 1 cost?
+3. Which landscaping company was selected and why was Carolina Lawns rejected?
+4. Who voted against the assessment increase and what alternative did they propose?
+5. What was the total cost of the community garden and how many raised beds were rented?
+6. Which security camera company was chosen and how much did it cost?
+7. What architectural request was made by the Chen family and what was the outcome?
+8. Why was Jessica Reeves' paint color request denied?
+9. Which board members are up for re-election and who is not seeking re-election?
+10. How many delinquent accounts were referred to collections and what was the total amount?
+
+--- Cross-Meeting / Timeline Questions ---
+
+11. What was the original pool completion target date and when did the pool actually reopen?
+12. How has the reserve fund balance changed throughout 2025?
+13. What is the total proposed budget for 2026 and what are the three largest line items?
+14. What incidents were captured on the security cameras after installation?
+15. What happened with the xeriscaping request at 187 Birchwood Lane?
